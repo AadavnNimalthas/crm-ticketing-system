@@ -1,0 +1,95 @@
+<!-- Nimalthas Authentication · Confirm signup
+     Paste into: Supabase -> Authentication -> Emails -> "Confirm signup".
+     Subject: Confirm your Nimalthas account -->
+<style>
+  @font-face {
+    font-family: 'Geist';
+    src: url('https://www.nimalthas.com/email/Geist.woff2') format('woff2');
+    font-weight: 400; font-style: normal;
+  }
+  @font-face {
+    font-family: 'Geist';
+    src: url('https://www.nimalthas.com/email/Geist-Medium.woff2') format('woff2');
+    font-weight: 500; font-style: normal;
+  }
+  @font-face {
+    font-family: 'Geist Mono';
+    src: url('https://www.nimalthas.com/email/GeistMono.woff2') format('woff2');
+    font-weight: 400; font-style: normal;
+  }
+</style>
+<table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#050505;padding:48px 16px;">
+  <tr>
+    <td align="center">
+      <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="max-width:540px;">
+
+        <!-- masthead: logo + wordmark, left-aligned like the site header -->
+        <tr>
+          <td style="padding-bottom:30px;">
+            <table cellpadding="0" cellspacing="0" role="presentation">
+              <tr>
+                <td style="padding-right:14px;">
+                  <img src="https://www.nimalthas.com/email/logo.png" width="44" height="44" alt="Nimalthas" style="display:block;" />
+                </td>
+                <td style="font-family:'Geist Mono','SFMono-Regular',Menlo,Consolas,'Courier New',monospace;font-size:13px;letter-spacing:5px;color:#f4f1ea;">
+                  NIMALTHAS<span style="color:#c8e04e;">.</span>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- panel -->
+        <tr>
+          <td>
+            <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#0b0d10;border:1px solid #232831;">
+              <tr><td style="height:2px;background-color:#e25444;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#ec9440;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#e3c44c;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#58c468;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#36c2d9;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#4f82f5;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#8f5ff5;font-size:0;line-height:0;">&nbsp;</td><td style="height:2px;background-color:#d05ba6;font-size:0;line-height:0;">&nbsp;</td></tr>
+              <tr>
+                <td colspan="8" style="padding:38px 36px;">
+                  <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                    <tr>
+                      <td style="font-family:'Geist Mono','SFMono-Regular',Menlo,Consolas,'Courier New',monospace;font-size:10px;letter-spacing:4px;color:#c8e04e;padding-bottom:20px;">
+                        NIMALTHAS AUTHENTICATION &middot; ACCOUNT CONFIRMATION
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="font-family:'Geist',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:500;color:#f4f1ea;padding-bottom:16px;letter-spacing:-0.5px;line-height:1.15;">
+                        Confirm your account.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="font-family:'Geist',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.75;color:#a7adb8;padding-bottom:30px;">
+                        You created a Nimalthas account. Confirm your email below to activate it. Your creative files never touch your account: images stay inside the apps on your device.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding-bottom:32px;">
+                        <a href="{{ .ConfirmationURL }}"
+                           style="display:inline-block;background-color:#c8e04e;color:#050505;font-family:'Geist Mono','SFMono-Regular',Menlo,Consolas,'Courier New',monospace;font-size:12px;letter-spacing:2px;text-decoration:none;padding:16px 28px;">
+                          CONFIRM EMAIL &rarr;
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="font-family:'Geist',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;color:#5d646f;border-top:1px solid #232831;padding-top:22px;">
+                        If you didn't create this account, you can safely ignore this email and nothing will happen. This link expires after a short time and can only be used once.
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- footer, left-aligned mono like the site footer -->
+        <tr>
+          <td style="font-family:'Geist Mono','SFMono-Regular',Menlo,Consolas,'Courier New',monospace;font-size:9px;letter-spacing:2px;color:#5d646f;padding-top:24px;line-height:2;">
+            NIMALTHAS IMAGING ENHANCERS<br />
+            LOCAL-FIRST INTELLIGENT IMAGING TOOLS &middot; NIMALTHAS.COM
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
